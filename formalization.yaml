@@ -1,0 +1,29 @@
+schema_version: "0.4"
+title: "Sylvester–Schur Theorem on Prime Factors of Consecutive Integers (Erdős Problem 961)"
+description: >
+  Lean 4 formalization by Gemini Neon of the Sylvester–Schur theorem
+  (Erdos961.erdos_961.sylvester_schur from google-deepmind/formal-conjectures):
+  for every positive integer k and every m ≥ k + 1, the block of k consecutive integers
+  [m, m + k) contains an integer divisible by a prime strictly greater than k
+  (i.e. not (k + 1)-smooth).
+  Proved via Erdős's elementary binomial-coefficient method (1934) combining
+  Legendre/Kummer prime-power bounds on C(n, k), Chebyshev's primorial bound n# ≤ 4^n,
+  and prime-gap chains for small k.
+authors:
+  - name: "Hong Haomiao (洪浩淼)"
+    github: "dumbjack"
+    email: "281856524+dumbjack@users.noreply.github.com"
+  - name: "Gemini Neon"
+    role: "AI formalization"
+source:
+  repository: "https://github.com/google-deepmind/formal-conjectures"
+  file: "FormalConjectures/ErdosProblems/961.lean"
+  theorems:
+    - "Erdos961.erdos_961.sylvester_schur"
+references:
+  - "J. J. Sylvester, On arithmetical series, Messenger of Mathematics 21 (1892), 1–19, 87–120."
+  - "I. Schur, Einige Sätze über Primzahlen mit Anwendungen auf Irreduzibilitätsfragen, Sitzungsber. Preuss. Akad. Wiss. Phys.-Math. Kl. (1929), 125–136."
+  - "P. Erdős, A theorem of Sylvester and Schur, J. London Math. Soc. 9 (1934), 282–288."
+lean_version: "leanprover/lean4:v4.36.0"
+mathlib_rev: "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+license: "Apache-2.0"
